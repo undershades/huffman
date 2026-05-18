@@ -1,0 +1,29 @@
+============================================================
+      RAPPORT DE COMPRESSION HUFFMAN
+============================================================
+
+Fichier : aLaRechercheDuTempsPerdu.txt
+  - Taille initiale   : 58544112 bits
+  - Taille compressée : 31206042 bits
+  - Gain de place     : 46.7%
+------------------------------
+Fichier : leCid.txt
+  - Taille initiale   : 1024 bits
+  - Taille compressée : 557 bits
+  - Gain de place     : 45.6%
+------------------------------
+Fichier : leSavetierEtLeFinancier.txt
+  - Taille initiale   : 16312 bits
+  - Taille compressée : 9187 bits
+  - Gain de place     : 43.7%
+------------------------------
+Fichier : lesMiserables.txt
+  - Taille initiale   : 5243808 bits
+  - Taille compressée : 2889031 bits
+  - Gain de place     : 44.9%
+------------------------------
+Fichier : marcheTrain.txt
+  - Taille initiale   : 360 bits
+  - Taille compressée : 164 bits
+  - Gain de place     : 54.4%
+------------------------------
